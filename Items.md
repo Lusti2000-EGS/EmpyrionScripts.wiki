@@ -1,4 +1,2 @@
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| ID | English | Deutsch | Bemerkung | 
+| 2104 | 15mmBullet | 15mmBullet | BA/CV/SV/HV |
