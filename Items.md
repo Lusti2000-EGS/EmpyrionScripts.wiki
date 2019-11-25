@@ -1,4 +1,4 @@
-| ID | English | Deutsch | Stacksize | | Bemerkung | 
+| ID | English | Deutsch | Stacksize | Bemerkung | 
 | -- | -- | -- | -- | -- |
 | 2104 | 15mmBullet | 15mmBullet | | BA/CV/SV/HV |
 | 2198 | Pl.Charge SV | PK Ladung KR | | SV |
